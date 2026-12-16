@@ -1,0 +1,1 @@
+[{"relation": ["delegate_permission/common.handle_all_urls"], "target": {"namespace": "android_app", "package_name": "com.studio.diancan", "sha256_cert_fingerprints": ["45:3F:BA:FE:79:D4:57:22:2D:BD:6A:15:3E:2F:D5:44:77:B1:B0:51:EE:D3:EF:CA:37:89:0D:2C:41:1F:B2:AF"]}}]
